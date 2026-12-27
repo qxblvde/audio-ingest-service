@@ -1,10 +1,10 @@
 # Audio Ingest Service
 
-Go-сервис DictAI принимает аудиозаписи через HTTP, сохраняет их в MinIO и передаёт сервису распознавания речи по gRPC.
+Go-сервис принимает аудиозаписи через HTTP, сохраняет их в MinIO и передаёт сервису распознавания речи по gRPC.
 
 ## Запуск
 
-Для работы нужны PostgreSQL, MinIO, сервис рабочих пространств DictAI и сертификаты mTLS. Загрузка V2 включается через `AUDIO_INGEST_V2_ENABLED=true`.
+Для работы нужны PostgreSQL, MinIO, сервис рабочих пространств и сертификаты mTLS. Загрузка V2 включается через `AUDIO_INGEST_V2_ENABLED=true`.
 
 ```sh
 docker build --build-context audio_contracts=contracts/audio \
